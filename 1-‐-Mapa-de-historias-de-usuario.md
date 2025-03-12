@@ -10,10 +10,10 @@ Como usuario registrado, puede gestionar mis reservas y préstamos de semillas.
 > * Puede reservar semillas para recogerlas en el centro físico.
 > * Puede consultar sus reservas activas (sin recoger).
 > * Cuando recoge su reserva en el centro, el administrador la marca como recogida y automáticamente se genera un préstamo.
-> * En la sección de préstamos, puede ver:
-> * * Qué semillas ha recogido, junto su cantidad, fecha de recogida.
-> * * La fecha de devolución de dichas semillas.
-> * * Si ya están devueltas o no.
+>   * En la sección de préstamos, puede ver:
+>   * Qué semillas ha recogido, junto su cantidad, fecha de recogida.
+>   * La fecha de devolución de dichas semillas.
+>   * Si ya están devueltas o no.
 
 ## Administrador
 Como administrador, gestionar semillas, usuarios, reservas y préstamos para mantener el sistema organizado.
