@@ -1,2 +1,2 @@
-- 
-![zona no registrados (1)](https://github.com/user-attachments/assets/b38a2321-11a0-4c44-931e-3b8d6c20f8d6)
+[Mapa de navegación en SVG](https://drive.google.com/file/d/12Q4B_4UtiVeg9lqNJZR6yuox8IUmweC8/view?usp=sharing)
+![zona no registrados (1)](https://github.com/user-attachments/assets/264c433e-5260-4852-9a46-3a0a8992e97d)
