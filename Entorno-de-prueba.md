@@ -24,7 +24,6 @@ Puedes iniciar sesión con las siguientes credenciales:
 
 > Correo: administrador@admin.com
 > Contraseña: 123456789a
-> Usuario Normal
 
 ## Usuario normal
 
