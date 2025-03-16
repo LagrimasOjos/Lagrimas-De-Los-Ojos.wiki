@@ -22,5 +22,12 @@ Gestionar Reservas Usuario
 
 
 Gestionar Reservas admin
-![image](https://github.com/user-attachments/assets/893ec125-26ec-4d59-b0d1-cb1ffd7e9f8c)
+![image](https://github.com/user-attachments/assets/c78b6c42-8fbb-4f62-8539-6f851a1f18c8)
+
+Gestionar Prestamos admin
+![image](https://github.com/user-attachments/assets/2d77682c-bf6b-446c-bfa6-2f83a47d51ca)
+
+Gestionar semillas admin
+![image](https://github.com/user-attachments/assets/853ea485-ac5a-4e34-846b-8ae90e50662b)
+
 
