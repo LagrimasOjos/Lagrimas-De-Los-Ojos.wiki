@@ -11,8 +11,14 @@ REGISTER
 
 Gestionar Prestamos Usuario
 ![image](https://github.com/user-attachments/assets/682884dc-4f73-4898-87a7-0b4a57dd876a)
+![image](https://github.com/user-attachments/assets/457652b7-a140-43c5-a605-276fa5dfdd99)
+![image](https://github.com/user-attachments/assets/73599c02-075a-4751-b4bd-be04e1d5f5e1)
+
 
 Gestionar Reservas Usuario
 ![image](https://github.com/user-attachments/assets/0e776f02-c0e7-48da-9a8d-eb184dbea1c9)
+![image](https://github.com/user-attachments/assets/627698b0-5930-463e-9f5f-d6d995aa2481)
+![image](https://github.com/user-attachments/assets/85b386b0-22ad-4820-9ede-359b19b1c1e0)
+
 
 
