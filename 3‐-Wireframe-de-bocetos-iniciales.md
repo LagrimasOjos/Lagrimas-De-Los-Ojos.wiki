@@ -21,4 +21,6 @@ Gestionar Reservas Usuario
 ![image](https://github.com/user-attachments/assets/85b386b0-22ad-4820-9ede-359b19b1c1e0)
 
 
+Gestionar Reservas admin
+![image](https://github.com/user-attachments/assets/893ec125-26ec-4d59-b0d1-cb1ffd7e9f8c)
 
