@@ -9,10 +9,10 @@ LOGIN
 REGISTER
 ![image](https://github.com/user-attachments/assets/f85bc4eb-49b8-408d-983b-6a1c9755da07)
 
-Gestionar Prestamos Usuario/Administrador
+Gestionar Prestamos Usuario
 ![image](https://github.com/user-attachments/assets/682884dc-4f73-4898-87a7-0b4a57dd876a)
 
-Gestionar Reservas Usuario/Administrador 
+Gestionar Reservas Usuario
 ![image](https://github.com/user-attachments/assets/0e776f02-c0e7-48da-9a8d-eb184dbea1c9)
 
 
